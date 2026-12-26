@@ -1,6 +1,6 @@
 {
   "name": "yoursimulation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Discrete-event queue simulation + design optimization. Model service/queue/network systems (airport, hospital, data network, logistics, call center, factory), estimate waits/utilization/throughput, and find the cheapest design meeting a service target.",
   "author": {
     "name": "Dagan Gilat",
@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/dagangilat/yoursimulation-core",
   "repository": "https://github.com/dagangilat/yoursimulation-core",
-  "license": "MIT",
+  "license": "(MIT OR Apache-2.0)",
   "keywords": [
     "discrete-event-simulation",
     "des",

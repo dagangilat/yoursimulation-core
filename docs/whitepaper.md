@@ -35,7 +35,7 @@ Determinism is a design goal: identical `(model, seed)` ⇒ byte-identical resul
 
 ## 6. Integration
 
-The engine is the simulation core of **YourSim Studio** (a free visual app) but stands alone: import it as a library in a Node service or data pipeline, run the CLI in CI, or call it from a Web Worker in the browser. Zero runtime dependencies keeps the supply chain trivial; MIT licensing keeps usage unrestricted.
+The engine is the simulation core of **YourSim Studio** (a free visual app) but stands alone: import it as a library in a Node service or data pipeline, run the CLI in CI, or call it from a Web Worker in the browser. Zero runtime dependencies keeps the supply chain trivial; MIT / Apache 2.0 dual licensing keeps usage unrestricted.
 
 ## 7. Limitations
 
@@ -43,7 +43,7 @@ The engine models **queueing-network DES** — not agent-based, continuous, or s
 
 ## 8. License & links
 
-MIT · zero dependencies · `@plantagoai/yoursim-engine` on public npm.
+MIT or Apache 2.0 · zero dependencies · `@plantagoai/yoursim-engine` on public npm.
 
 - Docs: [yoursim-engine.plantagoai.com](https://yoursim-engine.plantagoai.com) · GitHub: [yoursimulation-core](https://github.com/dagangilat/yoursimulation-core)
 - See the [one-pager](/one-pager), [API & CLI](/api), [blocks](/blocks), [Cross-Entropy theory](/theory/04-cross-entropy), and the visual [Studio](https://yoursim.plantagoai.com).

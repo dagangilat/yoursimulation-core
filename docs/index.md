@@ -3,7 +3,7 @@ layout: home
 hero:
   name: YourSimulation Engine
   text: Open-source discrete-event simulation
-  tagline: A zero-dependency TypeScript engine for service, queue, and network systems — estimate waits, utilization, and throughput, and find the cheapest design that meets a service target. MIT licensed.
+  tagline: A zero-dependency TypeScript engine for service, queue, and network systems — estimate waits, utilization, and throughput, and find the cheapest design that meets a service target. Dual-licensed MIT or Apache 2.0.
   actions:
     - theme: brand
       text: API & CLI
@@ -40,7 +40,7 @@ The open-source engine documented here also powers **YourSimulation Studio** —
 - **Optimize, don't guess** — a Cross-Entropy search finds the cheapest design that still meets your service target.
 - **AI companion** — a bring-your-own-key agent that proposes model edits from plain language.
 
-**Free to use** — the Studio is free, and this engine underneath is open-source (MIT). Try it on a worked example: airport security, hospital triage, a bank branch, a factory line with breakdowns, a saturated restaurant, or a 100k-client CDN network — all ready to run.
+**Free to use** — the Studio is free, and this engine underneath is open-source (MIT or Apache 2.0). Try it on a worked example: airport security, hospital triage, a bank branch, a factory line with breakdowns, a saturated restaurant, or a 100k-client CDN network — all ready to run.
 
 ### Keep exploring
 

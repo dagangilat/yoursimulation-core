@@ -12,7 +12,7 @@ queue simulator with design optimization, plus the Claude Code skill/plugin that
 [![Launch the Studio](https://img.shields.io/badge/Studio-Launch%20app-4F46E5?style=flat-square)](https://yoursim.plantagoai.com)
 [![Engine docs](https://img.shields.io/badge/Docs-yoursim--engine.plantagoai.com-0E7490?style=flat-square)](https://yoursim-engine.plantagoai.com)
 [![npm](https://img.shields.io/npm/v/@plantagoai/yoursim-engine?style=flat-square&color=CB3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/@plantagoai/yoursim-engine)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-blue?style=flat-square)](#license)
 
 </div>
 
@@ -20,8 +20,8 @@ queue simulator with design optimization, plus the Claude Code skill/plugin that
 > model → estimate waits, utilization, and throughput → find the cheapest design
 > that meets a service target.
 
-**License: [MIT](./LICENSE)** — free to use, fork, and commercialize, no strings
-attached. Built for the public, education, researchers, and consultants.
+**License: [MIT](./LICENSE-MIT) or [Apache 2.0](./LICENSE-APACHE), at your option** —
+free to use, fork, and commercialize. Built for the public, education, researchers, and consultants.
 
 ## YourSimulation Studio
 
@@ -79,3 +79,16 @@ npm test
 This repo is the **open core**. The visual **Studio** (drag-and-drop editor,
 experiment runner, and optimization UI/UX) is a separate product — closed source,
 free to use — built on top of this engine.
+
+## License
+
+Licensed under either of
+
+- [MIT license](./LICENSE-MIT)
+- [Apache License, Version 2.0](./LICENSE-APACHE)
+
+at your option.
+
+Unless you explicitly state otherwise, any contribution intentionally submitted
+for inclusion in this work by you, as defined in the Apache-2.0 license, shall be
+dual licensed as above, without any additional terms or conditions.
