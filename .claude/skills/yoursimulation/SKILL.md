@@ -114,22 +114,22 @@ node type — see the docs "Example domain models" page for the coverage matrix.
 
 ## Run the CLI
 
-The `${CLAUDE_PLUGIN_ROOT:-.}` prefix resolves to the plugin root when installed
-as a plugin, and falls back to `.` (the repo root) when working in-repo — so the
-same commands run in both contexts. The model arg is a path, or `-` to read stdin.
+Requires Node.js and npm. `npx` downloads the engine from the public npm registry
+on first use, then the simulation runs locally. The version is pinned so results
+stay reproducible. The model arg is a path, or `-` to read stdin.
 
 ```bash
 # Validate the model graph (exits non-zero, prints {ok:false, issues:[...]} on failure)
-npx @plantagoai/yoursim-engine validate model.json
+npx -y @plantagoai/yoursim-engine@0.1.2 validate model.json
 
 # Run the experiment -> KPIs JSON (add --pretty to read it)
-npx @plantagoai/yoursim-engine run model.json --pretty
+npx -y @plantagoai/yoursim-engine@0.1.2 run model.json --pretty
 
 # Optimize parameters against a problem definition
-npx @plantagoai/yoursim-engine optimize model.json problem.json --pretty
+npx -y @plantagoai/yoursim-engine@0.1.2 optimize model.json problem.json --pretty
 
 # Record an event trace of a single run
-npx @plantagoai/yoursim-engine record model.json
+npx -y @plantagoai/yoursim-engine@0.1.2 record model.json
 ```
 
 Settings come from `model.settings`, or override with flags:
@@ -141,11 +141,13 @@ must be expressed in that one unit. E.g. "calls every 30 s, handled in ~4 min":
 pick `"timeUnit": "sec"` and use `interarrival` mean `30` and `service` mean
 `240` (not `4`). Mixing units silently produces answers off by 60×.
 
-Read a generated model from stdin with `-`:
+Read a generated model from stdin with `-`. Set `SKILL_DIR` to the folder that
+contains this SKILL.md:
 
 ```bash
-npx tsx "${CLAUDE_PLUGIN_ROOT:-.}/.claude/skills/yoursimulation/references/examples/generate-network.ts" 100 \
-  | npx @plantagoai/yoursim-engine run -
+SKILL_DIR="/path/to/yoursimulation"
+npx -y tsx@4.22.4 "$SKILL_DIR/references/examples/generate-network.ts" 100 \
+  | npx -y @plantagoai/yoursim-engine@0.1.2 run -
 ```
 
 ## Workflow

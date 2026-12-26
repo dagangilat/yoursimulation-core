@@ -2,7 +2,7 @@
   "name": "yoursimulation-core",
   "private": true,
   "type": "module",
-  "license": "MIT",
+  "license": "(MIT OR Apache-2.0)",
   "description": "Open-source discrete-event simulation engine + CLI + Claude skill for YourSimulation.",
   "homepage": "https://github.com/dagangilat/yoursimulation-core",
   "repository": "https://github.com/dagangilat/yoursimulation-core",

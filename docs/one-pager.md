@@ -1,6 +1,6 @@
 # YourSim Engine — one-pager
 
-**A fast, deterministic discrete-event simulation + design-optimization engine for service, queue, and network systems — in TypeScript, zero dependencies, MIT.**
+**A fast, deterministic discrete-event simulation + design-optimization engine for service, queue, and network systems — in TypeScript, zero dependencies, MIT or Apache 2.0.**
 
 `npm i @plantagoai/yoursim-engine` · `npx @plantagoai/yoursim-engine run model.json`
 
@@ -36,7 +36,7 @@ A model is a graph of **12 block types** — `source · queue · resource · del
 | | |
 |---|---|
 | Package | `@plantagoai/yoursim-engine` (public npm) |
-| License | MIT · zero runtime dependencies |
+| License | MIT or Apache 2.0 · zero runtime dependencies |
 | Language | TypeScript (ESM + types) |
 | Docs | [yoursim-engine.plantagoai.com](https://yoursim-engine.plantagoai.com) |
 | Visual companion | [YourSim Studio](https://yoursim.plantagoai.com) — free |

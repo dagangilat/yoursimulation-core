@@ -11,14 +11,14 @@ aside: false
   <div class="mark">▚</div>
   <div>
     <div class="name">YourSim Engine</div>
-    <div class="tag">DES + design optimization · TypeScript · MIT</div>
+    <div class="tag">DES + design optimization · TypeScript · MIT / Apache 2.0</div>
   </div>
 </div>
 
 <div class="kit-card kit-hero">
   <span class="kit-pill">YourSim Engine</span>
   <h1>Simulate any queue or network system — and optimize its design — from one small library.</h1>
-  <p class="sub">A fast, deterministic discrete-event simulation engine with a built-in Cross-Entropy optimizer. TypeScript, zero dependencies, MIT. Library, CLI, or Web Worker.</p>
+  <p class="sub">A fast, deterministic discrete-event simulation engine with a built-in Cross-Entropy optimizer. TypeScript, zero dependencies, MIT or Apache 2.0. Library, CLI, or Web Worker.</p>
   <div class="kit-callout"><code>npm i @plantagoai/yoursim-engine</code> · <code>npx @plantagoai/yoursim-engine run model.json --pretty</code></div>
 </div>
 
@@ -61,7 +61,7 @@ aside: false
   <div class="kit-material" style="--accent:#F43F5E">
     <span class="chip">⌥ source</span>
     <h3>GitHub</h3>
-    <p>MIT, open source — read the code, file issues, contribute.</p>
+    <p>MIT or Apache 2.0, open source — read the code, file issues, contribute.</p>
     <a class="go" href="https://github.com/dagangilat/yoursimulation-core">Repo →</a>
   </div>
   <div class="kit-material" style="--accent:#F59E0B">
